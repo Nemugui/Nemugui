@@ -10,6 +10,8 @@ I'm a BS Information Technology student at **University of Camarines Norte (UCN)
 
 I believe in learning by doing — every concept I study gets practiced in my home lab running **Kali Linux**.
 
+> 🚩 **Current Focus:** Preparing for **HackForGov 2026 — Bicol Regional Qualifying Round** (DICT Capture-the-Flag, Naga City, Dec 7 2026) while continuing my Linux fundamentals.
+
 ---
 
 ## 🎯 Goal
@@ -32,7 +34,7 @@ Long term   →  Work as a professional Penetration Tester
 | Nmap Mastery | Week 1 — Scan types, NSE, Output formats | ✅ Complete |
 | Wireshark Mastery | Week 2 — tshark, GUI, Malware pcap analysis | ✅ Complete |
 | Combined Practice | Week 3 — nmap + Wireshark + Full Report | ✅ Complete |
-| Phase 3 | Linux | 🔄 In Progress |
+| Phase 3 | Linux — file system & core commands done; permissions onward next | 🔄 In Progress |
 | Phase 4 | Python for Security | ⏳ Upcoming |
 | Phase 5 | Web Technologies | ⏳ Upcoming |
 | Phase 6 | Cybersecurity Fundamentals | ⏳ Upcoming |
@@ -52,6 +54,8 @@ Long term   →  Work as a professional Penetration Tester
 ### Currently Learning
 - **Phase 3 Linux** — deep file system, permissions,
   bash scripting, cron jobs, SSH, log analysis
+- **Web Exploitation (CTF)** — source inspection, DevTools recon,
+  robots.txt discovery, cookie/session tampering (Broken Access Control)
 
 ### Completed Skills
 - **Nmap** — all scan types, NSE scripts, output formats,
@@ -66,6 +70,7 @@ Long term   →  Work as a professional Penetration Tester
   chaining, wildcards, process management
 - **Network Fundamentals** — OSI model, TCP/IP, DNS,
   DHCP, NAT, subnetting, protocols, ports
+
 ### Tools I've Used
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kali-linux&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-004088?style=flat&logoColor=white)
@@ -106,7 +111,7 @@ Network      →  Bridged adapter (real network access)
 | [home-network-recon](https://github.com/Nemugui/home-network-recon) | Home network reconnaissance report and findings | ✅ Done |
 | [linux-cli-practice](https://github.com/Nemugui/linux-cli-practice) | CLI exercises, challenges, and command references | 🔄 Active |
 | [python-security-tools](https://github.com/Nemugui/python-security-tools) | Security tools built with Python (Phase 4) | ⏳ Coming Soon |
-| [ctf-writeups](https://github.com/Nemugui/ctf-writeups) | CTF challenge write-ups and solutions | ⏳ Coming Soon |
+| [ctf-writeups](https://github.com/Nemugui/ctf-writeups) | CTF challenge write-ups and solutions (web exploitation & more) | 🔄 Active |
 
 ---
 
@@ -144,6 +149,14 @@ As part of Phase 2 networking practice, I conducted a full reconnaissance of my 
 
 ---
 
+## 🏁 Competitions
+
+| Event | Role | Status |
+|-------|------|--------|
+| HackForGov 2026 — Bicol Regional Qualifying Round (DICT CTF, Naga City) | Competitor — Team Besties (UCN) | ⏳ Dec 7, 2026 |
+
+---
+
 ## 🌐 Platforms
 
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white)](https://tryhackme.com)
@@ -151,7 +164,10 @@ As part of Phase 2 networking practice, I conducted a full reconnaissance of my 
 - ✅ Pre-Security path — complete
 - ✅ Nmap room — complete
 - ✅ Wireshark room — complete
+- 🔄 OWASP Top 10 — in progress
 - 🔄 Jr Penetration Tester path — upcoming
+
+**picoCTF / CyLab Security Academy** — practicing web exploitation challenges
 
 ---
 
