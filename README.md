@@ -10,7 +10,7 @@ I'm a BS Information Technology student at **University of Camarines Norte (UCN)
 
 I believe in learning by doing — every concept I study gets practiced in my home lab running **Kali Linux**.
 
-> 🚩 **Current Focus:** Preparing for **HackForGov 2026 — Bicol Regional Qualifying Round** (DICT Capture-the-Flag, Naga City, Dec 7 2026) while continuing my Linux fundamentals.
+> 🚩 **Current Focus:** Finishing Phase 3 Linux (permissions, bash scripting, log analysis) and the Google Cybersecurity Certificate.
 
 ---
 
@@ -108,10 +108,10 @@ Network      →  Bridged adapter (real network access)
 | Repository | Description | Status |
 |------------|-------------|--------|
 | [cybersecurity-learning-notes](https://github.com/Nemugui/cybersecurity-learning-notes) | Phase by phase study notes and cheat sheets | 🔄 Active |
-| [home-network-recon](https://github.com/Nemugui/home-network-recon) | Home network reconnaissance report and findings | ✅ Done |
+| [home-network-reconnaissance](https://github.com/Nemugui/Home-network-reconnaissance) | Home network reconnaissance report and findings | ✅ Done |
 | [linux-cli-practice](https://github.com/Nemugui/linux-cli-practice) | CLI exercises, challenges, and command references | 🔄 Active |
-| [python-security-tools](https://github.com/Nemugui/python-security-tools) | Security tools built with Python (Phase 4) | ⏳ Coming Soon |
-| [ctf-writeups](https://github.com/Nemugui/ctf-writeups) | CTF challenge write-ups and solutions (web exploitation & more) | 🔄 Active |
+| python-security-tools | Security tools built with Python (Phase 4) | ⏳ Coming Soon |
+| ctf-writeups | CTF challenge write-ups and solutions (web exploitation & more) | ⏳ Coming Soon |
 
 ---
 
@@ -120,7 +120,7 @@ Network      →  Bridged adapter (real network access)
 As part of Phase 2 networking practice, I conducted a full reconnaissance of my home network using Kali Linux and nmap.
 
 **What I found:**
-- Mapped 4 active devices on `192.168.110.0/24`
+- Mapped 14 active devices on `192.168.110.0/24`
 - Discovered LG Smart TV exposing 8 open ports including HTTP on 8008
 - Identified router running **lighttpd** web server with firmware version exposed in banner
 - Analyzed DNS performance: Cloudflare (11ms) vs Google (55ms) vs ISP (63ms)
@@ -135,6 +135,7 @@ As part of Phase 2 networking practice, I conducted a full reconnaissance of my 
 | Certification | Status | Date |
 |---------------|--------|------|
 | Cisco Introduction to Cybersecurity | ✅ Completed | Nov 8, 2026 |
+| Foundations of Cybersecurity (Google, Coursera) | ✅ Completed | Nov 15, 2026 |
 | Google Cybersecurity Certificate | 🔄 In Progress | Started Nov 2026 |
 | CompTIA Security+ | ⏳ Planned | 2026-2027 |
 | eJPT | ⏳ Planned | 2027 |
@@ -145,15 +146,7 @@ As part of Phase 2 networking practice, I conducted a full reconnaissance of my 
 ![Cisco Certificate](https://github.com/Nemugui/cybersecurity-learning-notes/blob/main/certificates/Cisco_Intro_to_Cybersecurity_Certificate.png?raw=true)
 
 > 🎓 Cisco Networking Academy — Introduction to Cybersecurity
-> Issued: November 8, 2026 | Verified via
-
----
-
-## 🏁 Competitions
-
-| Event | Role | Status |
-|-------|------|--------|
-| HackForGov 2026 — Bicol Regional Qualifying Round (DICT CTF, Naga City) | Competitor — Team Besties (UCN) | ⏳ Dec 7, 2026 |
+> Issued: November 8, 2026
 
 ---
 
